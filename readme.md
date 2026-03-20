@@ -1,4 +1,4 @@
-# 🚀 Real-Time Company Data API (AI-Powered)
+#  Real-Time Company Data API (AI-Powered)
 
 ##  Overview
 
